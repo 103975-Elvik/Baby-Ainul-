@@ -1,0 +1,1135 @@
+/* ================================================================
+   RESET & GLOBAL — FONT BESAR & JELAS
+   ================================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', 'Segoe UI', sans-serif;
+    background: #ffd6e5;
+    color: #2d0a1a;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    line-height: 1.9;
+    overflow-x: hidden;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* ================================================================
+   FLOATING BUNNIES & HEARTS — LEBIH BANYAK & JELAS
+   ================================================================ */
+.floating-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.float-item {
+    position: absolute;
+    font-size: 2.5rem;
+    opacity: 0.25;
+    animation: floatBg linear infinite;
+    user-select: none;
+    font-weight: 700;
+    text-shadow: 0 0 20px rgba(255, 50, 100, 0.2);
+}
+
+@keyframes floatBg {
+    0% { transform: translateY(100vh) scale(0.5) rotate(0deg); opacity: 0; }
+    10% { opacity: 0.3; }
+    90% { opacity: 0.3; }
+    100% { transform: translateY(-10vh) scale(1.4) rotate(360deg); opacity: 0; }
+}
+
+/* ================================================================
+   CONTAINER — BACKGROUND PINK TERANG
+   ================================================================ */
+.container {
+    max-width: 950px;
+    width: 100%;
+    background: rgba(255, 240, 245, 0.95);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 4px solid #ff3a7a;
+    border-radius: 50px;
+    padding: 60px 55px;
+    position: relative;
+    z-index: 1;
+    margin: 20px 0;
+    box-shadow: 0 30px 80px rgba(255, 50, 120, 0.3);
+}
+
+/* ================================================================
+   NAVIGATION DOTS — BESAR DAN JELAS
+   ================================================================ */
+.nav-dots {
+    position: fixed;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    z-index: 100;
+}
+
+.dot {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: rgba(255, 50, 120, 0.15);
+    border: 3px solid rgba(255, 50, 120, 0.2);
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.dot:hover {
+    background: rgba(255, 50, 120, 0.4);
+    transform: scale(1.4);
+}
+
+.dot.active {
+    background: #ff3a7a;
+    border-color: #ff3a7a;
+    box-shadow: 0 0 50px rgba(255, 50, 120, 0.5);
+    transform: scale(1.3);
+}
+
+/* ================================================================
+   SECTIONS — FONT BESAR
+   ================================================================ */
+.section {
+    margin-bottom: 90px;
+    opacity: 0;
+    transform: translateY(30px);
+    animation: fadeUp 0.8s ease forwards;
+}
+
+.section:nth-child(2) { animation-delay: 0.08s; }
+.section:nth-child(3) { animation-delay: 0.16s; }
+.section:nth-child(4) { animation-delay: 0.24s; }
+.section:nth-child(5) { animation-delay: 0.32s; }
+.section:nth-child(6) { animation-delay: 0.40s; }
+.section:nth-child(7) { animation-delay: 0.48s; }
+
+@keyframes fadeUp {
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.section-label {
+    font-size: 1.1rem;
+    letter-spacing: 8px;
+    color: #ff3a7a;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-weight: 800;
+    text-shadow: 0 2px 10px rgba(255, 50, 120, 0.1);
+}
+
+.section-title {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 2.8rem;
+    font-weight: 800;
+    color: #2d0a1a;
+    margin-bottom: 35px;
+    letter-spacing: 1px;
+    text-shadow: 0 2px 15px rgba(255, 50, 120, 0.08);
+}
+
+/* ================================================================
+   DIVIDER — PINK TERANG
+   ================================================================ */
+.divider {
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff3a7a, #ff6b9d, #ff3a7a);
+    margin: 25px auto;
+    border-radius: 4px;
+    box-shadow: 0 0 30px rgba(255, 50, 120, 0.2);
+}
+
+.divider.small {
+    width: 50px;
+    margin: 18px auto;
+}
+
+/* ================================================================
+   BUNNY DECORATION — BESAR & MENONJOL
+   ================================================================ */
+.bunny-deco {
+    font-size: 4rem;
+    text-align: center;
+    margin-bottom: 15px;
+    display: block;
+    font-weight: 700;
+    text-shadow: 0 0 40px rgba(255, 50, 120, 0.2);
+}
+
+.bunny-deco.bounce {
+    animation: bunnyHop 2s ease-in-out infinite;
+}
+
+.bunny-deco.big {
+    font-size: 6rem;
+}
+
+@keyframes bunnyHop {
+    0%, 100% { transform: translateY(0) scale(1); }
+    30% { transform: translateY(-15px) scale(1.08); }
+    60% { transform: translateY(-8px) scale(0.96); }
+}
+
+/* ================================================================
+   HERO — FOTO & NAMA BESAR
+   ================================================================ */
+.hero-content {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.photo-frame {
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin: 0 auto 28px;
+    position: relative;
+    padding: 8px;
+    background: linear-gradient(135deg, #ff3a7a, #ff6b9d, #ff3a7a);
+    background-size: 200% 200%;
+    animation: borderPulse 3s ease-in-out infinite;
+    transition: all 0.6s ease;
+    overflow: hidden;
+    border: 4px solid rgba(255, 50, 120, 0.3);
+    box-shadow: 0 0 60px rgba(255, 50, 120, 0.2);
+}
+
+@keyframes borderPulse {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.photo-frame:hover {
+    transform: scale(1.06);
+    box-shadow: 0 0 80px rgba(255, 50, 120, 0.35);
+}
+
+.photo-frame img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    position: relative;
+    z-index: 2;
+}
+
+.photo-glow {
+    position: absolute;
+    top: -30%;
+    left: -30%;
+    width: 160%;
+    height: 160%;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255, 50, 120, 0.25), transparent 70%);
+    animation: glowPulse 3s ease-in-out infinite;
+    z-index: 1;
+}
+
+@keyframes glowPulse {
+    0%, 100% { opacity: 0.5; transform: scale(1); }
+    50% { opacity: 1; transform: scale(1.15); }
+}
+
+.name-title {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 4.5rem;
+    font-weight: 900;
+    color: #2d0a1a;
+    letter-spacing: 4px;
+    margin-bottom: 8px;
+    text-shadow: 0 2px 30px rgba(255, 50, 120, 0.12);
+}
+
+.subtitle-elegant {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #ff3a7a;
+    letter-spacing: 6px;
+    text-shadow: 0 0 20px rgba(255, 50, 120, 0.1);
+}
+
+.hero-quote {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.7rem;
+    font-weight: 600;
+    color: #2d0a1a;
+    line-height: 2;
+    margin: 22px 0 25px;
+    min-height: 80px;
+    transition: opacity 0.5s ease;
+    background: rgba(255, 50, 120, 0.06);
+    padding: 20px 30px;
+    border-radius: 20px;
+    border-left: 6px solid #ff3a7a;
+    box-shadow: 0 4px 20px rgba(255, 50, 120, 0.04);
+}
+
+/* ================================================================
+   BUTTONS — BESAR & JELAS
+   ================================================================ */
+.hero-buttons {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    padding: 16px 38px;
+    border-radius: 50px;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    font-weight: 700;
+    text-transform: uppercase;
+    border: none;
+}
+
+.hero-btn.primary {
+    background: linear-gradient(135deg, #ff3a7a, #ff6b9d);
+    color: #ffffff;
+    box-shadow: 0 6px 35px rgba(255, 50, 120, 0.35);
+}
+
+.hero-btn.primary:hover {
+    transform: translateY(-4px) scale(1.03);
+    box-shadow: 0 10px 45px rgba(255, 50, 120, 0.5);
+}
+
+.hero-btn.secondary {
+    background: transparent;
+    border: 3px solid rgba(255, 50, 120, 0.3);
+    color: #ff3a7a;
+}
+
+.hero-btn.secondary:hover {
+    background: rgba(255, 50, 120, 0.08);
+    border-color: #ff3a7a;
+    transform: translateY(-4px);
+}
+
+.hero-btn.tertiary {
+    background: rgba(255, 50, 120, 0.08);
+    border: 3px solid rgba(255, 50, 120, 0.15);
+    color: #2d0a1a;
+}
+
+.hero-btn.tertiary:hover {
+    background: rgba(255, 50, 120, 0.2);
+    transform: translateY(-4px);
+}
+
+.heart-response {
+    margin-top: 22px;
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: rgba(255, 50, 120, 0.6);
+    transition: opacity 0.6s ease;
+}
+
+.heart-response .heart-beat {
+    display: inline-block;
+    animation: heartBeat 0.8s ease-in-out infinite;
+    font-size: 2.2rem;
+}
+
+.heart-response .bunny-hop {
+    display: inline-block;
+    animation: bunnyHop 0.6s ease-in-out 3;
+    font-size: 2.5rem;
+}
+
+@keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    30% { transform: scale(1.6); }
+    60% { transform: scale(1); }
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* ================================================================
+   LETTER — FONT BESAR
+   ================================================================ */
+.letter-container {
+    background: rgba(255, 255, 255, 0.6);
+    border: 2px solid rgba(255, 50, 120, 0.12);
+    border-radius: 24px;
+    padding: 45px 50px;
+    position: relative;
+}
+
+.letter-greeting {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: #ff3a7a;
+    margin-bottom: 22px;
+}
+
+.letter-content p {
+    font-size: 1.2rem;
+    font-weight: 500;
+    color: #2d0a1a;
+    margin-bottom: 20px;
+    line-height: 2.2;
+}
+
+.letter-closing {
+    margin-top: 30px;
+    font-style: italic;
+    font-size: 1.2rem;
+    color: #2d0a1a;
+}
+
+.letter-closing strong {
+    font-style: normal;
+    font-weight: 700;
+    color: #ff3a7a;
+    font-size: 1.3rem;
+}
+
+.letter-actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.letter-btn {
+    background: transparent;
+    border: 2px solid rgba(255, 50, 120, 0.15);
+    color: rgba(255, 50, 120, 0.5);
+    padding: 12px 32px;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.letter-btn:hover {
+    border-color: rgba(255, 50, 120, 0.35);
+    color: #ff3a7a;
+    background: rgba(255, 50, 120, 0.04);
+}
+
+/* ================================================================
+   PRAISES — 12 KAD BESAR
+   ================================================================ */
+.praises-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.praise-card {
+    background: rgba(255, 255, 255, 0.6);
+    border: 2px solid rgba(255, 50, 120, 0.06);
+    border-radius: 20px;
+    padding: 25px 20px;
+    text-align: center;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.praise-card:hover {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: rgba(255, 50, 120, 0.2);
+    transform: translateY(-6px);
+    box-shadow: 0 10px 40px rgba(255, 50, 120, 0.08);
+}
+
+.praise-card:active {
+    transform: scale(0.97);
+}
+
+.praise-icon {
+    display: block;
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+
+.praise-card p {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #2d0a1a;
+    line-height: 1.7;
+}
+
+.praise-hover {
+    display: block;
+    font-size: 1.2rem;
+    color: rgba(255, 50, 120, 0.08);
+    margin-top: 12px;
+    transition: all 0.4s ease;
+    font-weight: 700;
+}
+
+.praise-card:hover .praise-hover {
+    color: rgba(255, 50, 120, 0.3);
+}
+
+.praise-response {
+    text-align: center;
+    margin-top: 22px;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: rgba(255, 50, 120, 0.5);
+    transition: opacity 0.6s ease;
+}
+
+/* ================================================================
+   REASONS — 20 REASONS BESAR
+   ================================================================ */
+.reasons-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px 35px;
+}
+
+.reason-card {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    padding: 14px 0;
+    border-bottom: 2px solid rgba(255, 50, 120, 0.05);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.reason-card:hover {
+    padding-left: 12px;
+    border-bottom-color: rgba(255, 50, 120, 0.12);
+}
+
+.reason-card.acknowledged {
+    background: rgba(255, 50, 120, 0.04);
+    border-radius: 10px;
+    padding-left: 14px;
+}
+
+.reason-card.acknowledged .reason-check {
+    color: #ff3a7a;
+}
+
+.reason-number {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: rgba(255, 50, 120, 0.25);
+    min-width: 38px;
+}
+
+.reason-card p {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #2d0a1a;
+    flex: 1;
+}
+
+.reason-check {
+    font-size: 1.3rem;
+    color: rgba(255, 50, 120, 0.12);
+    transition: all 0.4s ease;
+    font-weight: 700;
+}
+
+.reason-counter {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: rgba(255, 50, 120, 0.3);
+    letter-spacing: 1px;
+}
+
+.reason-counter span {
+    color: #ff3a7a;
+    font-weight: 800;
+    font-size: 1.5rem;
+}
+
+.acknowledge-all-btn {
+    display: block;
+    margin: 22px auto 0;
+    background: transparent;
+    border: 2px solid rgba(255, 50, 120, 0.12);
+    color: rgba(255, 50, 120, 0.4);
+    padding: 14px 42px;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.acknowledge-all-btn:hover {
+    background: rgba(255, 50, 120, 0.04);
+    border-color: rgba(255, 50, 120, 0.25);
+    color: #ff3a7a;
+}
+
+/* ================================================================
+   INTERACTIVE — BESAR & JELAS
+   ================================================================ */
+.interactive-block {
+    background: rgba(255, 255, 255, 0.5);
+    border: 2px solid rgba(255, 50, 120, 0.06);
+    border-radius: 24px;
+    padding: 30px 35px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.interactive-block:hover {
+    border-color: rgba(255, 50, 120, 0.12);
+}
+
+.interactive-label {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: rgba(255, 50, 120, 0.6);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+/* Love Meter */
+.love-meter {
+    width: 100%;
+    height: 16px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    margin-bottom: 18px;
+    border: 2px solid rgba(255, 50, 120, 0.08);
+}
+
+.meter-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ff3a7a, #ff6b9d, #ff3a7a);
+    background-size: 200% 100%;
+    animation: shimmerMeter 2s ease-in-out infinite;
+    border-radius: 16px;
+    transition: width 1.2s ease;
+    width: 0%;
+}
+
+@keyframes shimmerMeter {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+.meter-text {
+    position: absolute;
+    right: 6px;
+    top: -28px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: rgba(255, 50, 120, 0.4);
+}
+
+/* Buttons */
+.interactive-btn {
+    background: transparent;
+    border: 2px solid rgba(255, 50, 120, 0.15);
+    color: #ff3a7a;
+    padding: 12px 34px;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    margin: 4px;
+}
+
+.interactive-btn:hover {
+    background: rgba(255, 50, 120, 0.06);
+    border-color: rgba(255, 50, 120, 0.3);
+    transform: translateY(-3px);
+}
+
+.interactive-btn.small {
+    padding: 8px 20px;
+    font-size: 0.85rem;
+}
+
+/* Mood Selector */
+.mood-selector {
+    display: flex;
+    gap: 14px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.mood-btn {
+    background: rgba(255, 255, 255, 0.6);
+    border: 2px solid rgba(255, 50, 120, 0.06);
+    color: rgba(255, 50, 120, 0.4);
+    padding: 12px 28px;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+
+.mood-btn:hover {
+    background: rgba(255, 255, 255, 0.85);
+    border-color: rgba(255, 50, 120, 0.2);
+    color: #ff3a7a;
+}
+
+.mood-btn.selected {
+    background: rgba(255, 50, 120, 0.08);
+    border-color: rgba(255, 50, 120, 0.3);
+    color: #ff3a7a;
+    box-shadow: 0 0 50px rgba(255, 50, 120, 0.06);
+}
+
+.mood-response {
+    margin-top: 18px;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: rgba(255, 50, 120, 0.5);
+    transition: opacity 0.6s ease;
+}
+
+/* Secret Button */
+.secret-btn {
+    background: transparent;
+    border: 2px solid rgba(255, 50, 120, 0.08);
+    color: rgba(255, 50, 120, 0.3);
+    padding: 16px 50px;
+    border-radius: 40px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    cursor: pointer;
+    transition: all 0.5s ease;
+    text-transform: uppercase;
+}
+
+.secret-btn:hover {
+    background: rgba(255, 50, 120, 0.04);
+    border-color: rgba(255, 50, 120, 0.2);
+    color: #ff3a7a;
+    letter-spacing: 6px;
+}
+
+.secret-message {
+    margin-top: 20px;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #2d0a1a;
+    line-height: 2;
+    transition: opacity 0.8s ease;
+}
+
+.secret-heart {
+    display: inline-block;
+    font-size: 2.5rem;
+    margin-top: 12px;
+    animation: heartBeat 1.2s ease-in-out infinite;
+}
+
+/* Clicker Display */
+.clicker-display {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #2d0a1a;
+    margin: 10px 0 16px;
+}
+
+.clicker-display span {
+    color: #ff3a7a;
+    font-weight: 800;
+    font-size: 1.7rem;
+}
+
+/* Compliment Text */
+.compliment-text {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #2d0a1a;
+    min-height: 50px;
+    margin: 10px 0 16px;
+    font-style: italic;
+    background: rgba(255, 50, 120, 0.04);
+    padding: 14px 24px;
+    border-radius: 16px;
+    border-left: 4px solid #ff3a7a;
+}
+
+/* ================================================================
+   WISHES — 12 WISHES BESAR
+   ================================================================ */
+.wishes-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px 35px;
+}
+
+.wish-card {
+    display: flex;
+    gap: 18px;
+    padding: 14px 0;
+    border-bottom: 2px solid rgba(255, 50, 120, 0.05);
+    align-items: flex-start;
+    transition: all 0.3s ease;
+}
+
+.wish-number {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: rgba(255, 50, 120, 0.15);
+    min-width: 36px;
+}
+
+.wish-card p {
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #2d0a1a;
+    font-style: italic;
+}
+
+.wish-btn {
+    background: transparent;
+    border: 2px solid rgba(255, 50, 120, 0.08);
+    color: rgba(255, 50, 120, 0.3);
+    padding: 14px 42px;
+    border-radius: 40px;
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    margin-top: 22px;
+    text-transform: uppercase;
+}
+
+.wish-btn:hover {
+    background: rgba(255, 50, 120, 0.04);
+    border-color: rgba(255, 50, 120, 0.2);
+    color: #ff3a7a;
+}
+
+.wish-response {
+    text-align: center;
+    margin-top: 20px;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-style: italic;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: rgba(255, 50, 120, 0.5);
+    transition: opacity 0.6s ease;
+}
+
+/* ================================================================
+   FINAL — BESAR & MENONJOL
+   ================================================================ */
+.final-content {
+    text-align: center;
+    padding: 30px 0;
+}
+
+.final-big {
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 3rem;
+    font-weight: 800;
+    color: #2d0a1a;
+    line-height: 1.6;
+    text-shadow: 0 2px 20px rgba(255, 50, 120, 0.06);
+}
+
+.final-sub {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: rgba(255, 50, 120, 0.5);
+    margin-top: 14px;
+}
+
+.final-signature {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    font-family: 'Playfair Display', 'Georgia', serif;
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: rgba(255, 50, 120, 0.3);
+}
+
+.final-year {
+    color: rgba(255, 50, 120, 0.12);
+    font-size: 1rem;
+}
+
+.final-hearts {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    font-size: 2.8rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+.final-hearts span {
+    transition: all 0.4s ease;
+    display: inline-block;
+}
+
+.final-hearts span:hover {
+    transform: scale(1.6);
+    color: #ff3a7a;
+}
+
+.final-btn {
+    background: transparent;
+    border: 2px solid rgba(255, 50, 120, 0.08);
+    color: rgba(255, 50, 120, 0.3);
+    padding: 14px 48px;
+    border-radius: 40px;
+    font-size: 1.1rem;
+    font-weight: 700;
+    letter-spacing: 4px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    margin-top: 22px;
+    text-transform: uppercase;
+}
+
+.final-btn:hover {
+    background: rgba(255, 50, 120, 0.04);
+    border-color: rgba(255, 50, 120, 0.2);
+    color: #ff3a7a;
+    letter-spacing: 6px;
+}
+
+/* ================================================================
+   FOOTER — JELAS
+   ================================================================ */
+footer {
+    text-align: center;
+    padding-top: 35px;
+    border-top: 3px solid rgba(255, 50, 120, 0.06);
+    margin-top: 20px;
+}
+
+footer p {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: rgba(255, 50, 120, 0.2);
+    letter-spacing: 3px;
+}
+
+/* ================================================================
+   RESPONSIVE — TULISAN TETAP BESAR DI PHONE
+   ================================================================ */
+@media (max-width: 800px) {
+    .container {
+        padding: 35px 28px;
+        border-radius: 35px;
+    }
+
+    .nav-dots {
+        right: 12px;
+        gap: 14px;
+    }
+
+    .dot {
+        width: 14px;
+        height: 14px;
+    }
+
+    .name-title {
+        font-size: 3rem;
+    }
+
+    .section-title {
+        font-size: 2.2rem;
+    }
+
+    .praises-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .reasons-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .wishes-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .letter-container {
+        padding: 28px;
+    }
+
+    .photo-frame {
+        width: 180px;
+        height: 180px;
+    }
+
+    .hero-quote {
+        font-size: 1.3rem;
+    }
+
+    .final-big {
+        font-size: 2.2rem;
+    }
+
+    .mood-selector {
+        gap: 10px;
+    }
+
+    .mood-btn {
+        padding: 8px 20px;
+        font-size: 0.85rem;
+    }
+
+    .interactive-block {
+        padding: 22px 20px;
+    }
+
+    .bunny-deco {
+        font-size: 3rem;
+    }
+
+    .bunny-deco.big {
+        font-size: 4.5rem;
+    }
+}
+
+@media (max-width: 500px) {
+    .container {
+        padding: 22px 16px;
+        border-radius: 28px;
+    }
+
+    .name-title {
+        font-size: 2.2rem;
+    }
+
+    .photo-frame {
+        width: 140px;
+        height: 140px;
+    }
+
+    .section-title {
+        font-size: 1.6rem;
+    }
+
+    .praises-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-btn {
+        width: 100%;
+        max-width: 300px;
+        padding: 14px 24px;
+        font-size: 0.95rem;
+    }
+
+    .interactive-block {
+        padding: 18px 14px;
+    }
+
+    .secret-btn {
+        padding: 12px 28px;
+        font-size: 0.85rem;
+    }
+
+    .final-big {
+        font-size: 1.8rem;
+    }
+
+    .final-hearts {
+        font-size: 2.2rem;
+        gap: 16px;
+    }
+
+    .letter-actions {
+        flex-direction: column;
+    }
+
+    .letter-btn {
+        width: 100%;
+    }
+
+    .hero-quote {
+        font-size: 1.1rem;
+        padding: 14px 18px;
+    }
+
+    .section-label {
+        font-size: 0.85rem;
+        letter-spacing: 5px;
+    }
+
+    .subtitle-elegant {
+        font-size: 1rem;
+        letter-spacing: 4px;
+    }
+
+    .clicker-display {
+        font-size: 1rem;
+    }
+
+    .clicker-display span {
+        font-size: 1.3rem;
+    }
+
+    .compliment-text {
+        font-size: 1rem;
+        padding: 10px 16px;
+    }
+
+    .mood-btn {
+        padding: 6px
